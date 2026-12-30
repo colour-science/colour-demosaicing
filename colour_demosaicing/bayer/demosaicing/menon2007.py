@@ -23,7 +23,7 @@ if typing.TYPE_CHECKING:
     from colour.hints import ArrayLike, Literal
 
 from colour.utilities import as_float_array, ones, tsplit, tstack
-from scipy.ndimage.filters import convolve, convolve1d
+from scipy.ndimage import convolve, convolve1d
 
 from colour_demosaicing.bayer import masks_CFA_Bayer
 
